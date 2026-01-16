@@ -1,21 +1,22 @@
 # Task-2
 This task introduced the core concepts of operating system security in both Linux and Windows. I learned as follows:
-Operating System Security – Protecting the OS from unauthorized access, misuse, and attacks.
 
-UNIX/Linux Fundamentals – Understanding multi-user, permission-based security models.
+- Operating System Security – Protecting the OS from unauthorized access, misuse, and attacks.
 
-User Accounts & Groups – Managing users, groups, and access control.
+- UNIX/Linux Fundamentals – Understanding multi-user, permission-based security models.
 
-Administrator vs Standard User – Difference between root/admin and normal users.
+- User Accounts & Groups – Managing users, groups, and access control.
 
-File Permissions – Controlling read, write, and execute access (Linux permissions & Windows ACLs).
+- Administrator vs Standard User – Difference between root/admin and normal users.
 
-Principle of Least Privilege – Granting only minimum required permissions.
+- File Permissions – Controlling read, write, and execute access (Linux permissions & Windows ACLs).
 
-Process Management – Monitoring running processes for security.
+- Principle of Least Privilege – Granting only minimum required permissions.
 
-Service Management – Identifying and disabling unnecessary services to reduce attack surface.
+- Process Management – Monitoring running processes for security.
 
-Firewall Configuration – Using UFW (Linux) and Windows Defender Firewall to control network traffic.
+- Service Management – Identifying and disabling unnecessary services to reduce attack surface.
 
-OS Hardening – Applying security best practices like updates, secure configs, and auditing
+- Firewall Configuration – Using UFW (Linux) and Windows Defender Firewall to control network traffic.
+
+- OS Hardening – Applying security best practices like updates, secure configs, and auditing
